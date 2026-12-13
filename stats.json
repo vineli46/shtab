@@ -1,10 +1,10 @@
 {
- "updated": "14.12 00:42",
+ "updated": "14.12 01:12",
  "today": {
-  "orders": 143,
+  "orders": 145,
   "delivered": 0,
-  "revenue": 139530.0,
-  "bottles": 534
+  "revenue": 140730.0,
+  "bottles": 538
  },
  "yesterday": {
   "orders": 300,
